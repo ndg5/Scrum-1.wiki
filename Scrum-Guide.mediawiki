@@ -1,4 +1,5 @@
 Welcome to the Scrum-1 wiki!
+
 **Tujuan Panduan Scrum**
 Scrum adalah kerangka kerja untuk mengembangkan, memberikan, dan mempertahankan produk yang kompleks. Panduan ini berisi definisi Scrum. Definisi ini terdiri dari peran, peristiwa, artefak, dan aturan Scrum yang mengikatnya. Ken Schwaber dan Jeff Sutherland mengembangkan Scrum; Panduan Scrum ditulis dan disediakan oleh mereka. Bersama-sama, mereka berdiri di belakang Panduan Scrum.
 
